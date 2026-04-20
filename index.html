@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김정우 | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      background: #f7f9fc;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 12px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    nav {
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    nav ul {
+      margin: 0;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: #1e293b;
+      font-weight: 600;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    section {
+      margin-bottom: 60px;
+    }
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 16px;
+      color: #0f172a;
+      border-left: 6px solid #2563eb;
+      padding-left: 12px;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #111827;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .tag {
+      background: #dbeafe;
+      color: #1d4ed8;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .links a {
+      display: inline-block;
+      margin-right: 12px;
+      margin-top: 10px;
+      text-decoration: none;
+      color: white;
+      background: #2563eb;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 24px 20px;
+    }
+    .project-list {
+      padding-left: 20px;
+    }
+    .project-list li {
+      margin-bottom: 10px;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      h2 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>김정우</h1>
+    <p>컴퓨터공학과 학생 | Unity · C# · Python · AI 프로젝트</p>
+    <div class="links">
+      <a href="https://github.com/your-github-id" target="_blank">GitHub</a>
+      <a href="mailto:your-email@example.com">Email</a>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">소개</a></li>
+      <li><a href="#skills">기술</a></li>
+      <li><a href="#projects">프로젝트</a></li>
+      <li><a href="#education">학업</a></li>
+      <li><a href="#contact">연락처</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section id="about">
+      <h2>소개</h2>
+      <div class="card">
+        <p>
+          안녕하세요. 저는 컴퓨터공학을 전공하며 Unity 게임 개발, Python 기반 데이터 처리,
+          인공지능 프로젝트에 관심을 가지고 공부하고 있는 김정우입니다.
+          포트폴리오를 통해 제가 수행한 프로젝트와 기술 역량을 정리했습니다.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>기술 스택</h2>
+      <div class="card">
+        <div class="skills">
+          <span class="tag">C</span>
+          <span class="tag">C#</span>
+          <span class="tag">Python</span>
+          <span class="tag">Unity</span>
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">Transformers</span>
+          <span class="tag">Oracle SQL</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>프로젝트</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Unity 2D 게임 개발</h3>
+          <p>Unity와 C#을 사용해 2D 액션/플랫포머 게임을 제작했습니다. 플레이어 이동, 점프, 적 AI, 함정, UI 등을 구현했습니다.</p>
+          <p><strong>기술:</strong> Unity, C#, Animator, Physics2D</p>
+        </div>
+        <div class="card">
+          <h3>TrOCR 기반 CAPTCHA 인식</h3>
+          <p>허깅페이스 TrOCR 모델을 파인튜닝하여 캡차 이미지의 문자를 인식하는 프로젝트를 진행했습니다.</p>
+          <p><strong>기술:</strong> Python, Transformers, Google Colab</p>
+        </div>
+        <div class="card">
+          <h3>컴퓨터 네트워크 학습 및 분석</h3>
+          <p>Wireshark를 활용한 패킷 분석과 네트워크 이론 학습 내용을 정리하고 실습했습니다.</p>
+          <p><strong>기술:</strong> Network, Wireshark, TCP/IP</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>학업 및 활동</h2>
+      <div class="card">
+        <ul class="project-list">
+          <li>호서대학교 컴퓨터공학과 재학</li>
+          <li>인공지능 심화 트랙 학습</li>
+          <li>Unity 게임 개발 및 AI 프로젝트 수행</li>
+          <li>데이터 통신, 네트워크, 데이터베이스, 객체지향 프로그래밍 학습</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>연락처</h2>
+      <div class="card">
+        <p><strong>Email:</strong> your-email@example.com</p>
+        <p><strong>GitHub:</strong> https://github.com/your-github-id</p>
+        <p><strong>Blog / Notion:</strong> 필요하면 추가</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 김정우 Portfolio. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
